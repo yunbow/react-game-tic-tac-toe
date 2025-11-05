@@ -1,0 +1,25 @@
+.container {
+  text-align: center;
+  background-color: var(--color-card);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-md);
+  max-width: 500px;
+  width: 100%;
+}
+
+.title {
+  color: var(--color-card-foreground);
+  margin-bottom: 20px;
+}
+
+/* レスポンシブデザイン */
+@media (max-width: 500px) {
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .container {
+    padding: 15px;
+  }
+}

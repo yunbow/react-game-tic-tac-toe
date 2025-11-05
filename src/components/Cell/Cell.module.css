@@ -1,0 +1,36 @@
+.cell {
+  background-color: var(--color-muted);
+  border-radius: var(--radius);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  height: 100px;
+  transition: background-color 0.3s;
+}
+
+.cell:hover {
+  background-color: var(--color-accent);
+}
+
+.cell.x {
+  color: var(--color-destructive);
+}
+
+.cell.o {
+  color: var(--color-primary);
+}
+
+.cell.win {
+  background-color: var(--color-accent);
+}
+
+/* レスポンシブデザイン */
+@media (max-width: 500px) {
+  .cell {
+    height: 80px;
+    font-size: 2rem;
+  }
+}
